@@ -1,1 +1,2 @@
 Mi primer archivo con Git
+Segundo cambio en mi archivo
